@@ -1,4 +1,4 @@
-# vote-direct
+# vote.direct
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,108 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-vote-direct is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://vote.direct/
+vote.direct provides a secure online voting platform for homeowners associations, churches, nonprofits, clubs, and unions. It offers mailed ballot handling, digital voting, audit trails, and optional full election management starting at $199. Features include biometric verification, SMS polls, and embeddable voting widgets, supporting up to 25 free voters per election.
+
+**Areas:** Voting · Platform · HOA · Nonprofit · Secure
+
+## vote.direct on APIs.io
+
+Everything profiled for vote.direct is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vote-direct/](https://apis.io/providers/vote-direct/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [vote-direct](https://apis.io/apis/vote-direct/vote-direct/) — vote.direct provides a secure online voting platform for homeowners associations, churches, nonprofits, clubs, and unions.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [vote.direct Domain Security](https://apis.io/security/vote-direct/vote-direct-domain-security/)
+- [vote.direct Trust Center](https://apis.io/security/vote-direct/vote-direct-trust-center/)
+- [vote.direct Vulnerability Disclosure](https://apis.io/security/vote-direct/vote-direct-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [vote.direct Plans Pricing](https://apis.io/plans/vote-direct/vote-direct-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://vote.direct/)
+- [Documentation](https://vote.direct/docs)
+- [Getting started](https://vote.direct/use-cases)
+- [Pricing](https://vote.direct/pricing)
+- [Support](https://vote.direct/contact)
+- [Blog](https://vote.direct/blog)
+- [Security](https://vote.direct/security)
+- [Compliance](https://vote.direct/security)
+- [Terms of service](https://vote.direct/terms)
+- [Privacy policy](https://vote.direct/privacy)
+- [Status](https://vote.direct/status)
+
+## API Evangelist rating
+
+**Kin Score 40.1** — developing · rubric 0.30.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 28.6 |
+| Contract governance | 0.0 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 28.6 |
+| Access clarity | 71.9 |
+
+**Agent readiness 43.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vote-direct/](https://apis.io/providers/vote-direct/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for vote.direct: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vote-direct/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
